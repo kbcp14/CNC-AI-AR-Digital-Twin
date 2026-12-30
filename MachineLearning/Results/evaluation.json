@@ -1,0 +1,437 @@
+{
+  "seed": 2026,
+  "split": {
+    "train": [
+      "sim-00007961-0021",
+      "sim-00007961-0009",
+      "sim-00007961-0027",
+      "sim-00007961-0004",
+      "sim-00007961-0010",
+      "sim-00007961-0016",
+      "sim-00007961-0012",
+      "sim-00007961-0018",
+      "sim-00007961-0024",
+      "sim-00007961-0005",
+      "sim-00007961-0023",
+      "sim-00007961-0029",
+      "sim-00007961-0019",
+      "sim-00007961-0025",
+      "sim-00007961-0001",
+      "sim-00007961-0014",
+      "sim-00007961-0020",
+      "sim-00007961-0008"
+    ],
+    "validation": [
+      "sim-00007961-0003",
+      "sim-00007961-0028",
+      "sim-00007961-0030",
+      "sim-00007961-0011",
+      "sim-00007961-0007",
+      "sim-00007961-0002"
+    ],
+    "test": [
+      "sim-00007961-0015",
+      "sim-00007961-0022",
+      "sim-00007961-0006",
+      "sim-00007961-0017",
+      "sim-00007961-0013",
+      "sim-00007961-0026"
+    ]
+  },
+  "audit": {
+    "measurements": {
+      "rows": 10830,
+      "missing": {
+        "timestamp_utc": 0,
+        "session_id": 0,
+        "sample_index": 0,
+        "elapsed_s": 0,
+        "machine_state": 0,
+        "commanded_rpm": 0,
+        "actual_rpm": 0,
+        "temperature_c": 0,
+        "vibration_mm_s": 0,
+        "motor_current_a": 0,
+        "tool_wear_pct": 0,
+        "cutting_force_n": 0,
+        "coolant_pct": 0,
+        "cycle_count": 0
+      },
+      "duplicate_rows": 0,
+      "sha256": "9c213dffd3ac70ea73e52c7ca328c39675360c9cac8608a978213d7d4dc6a1e6",
+      "duplicate_keys": 0
+    },
+    "ground_truth": {
+      "rows": 10830,
+      "missing": {
+        "session_id": 0,
+        "sample_index": 0,
+        "fault_ground_truth": 0,
+        "fault_severity_pct": 0
+      },
+      "duplicate_rows": 0,
+      "sha256": "eb91c06d3a1c86575fd6c4496451440e1274ba303e8108651ab9d3892db077df",
+      "duplicate_keys": 0
+    },
+    "sessions": {
+      "rows": 30,
+      "missing": {
+        "session_id": 0,
+        "planned_fault": 0,
+        "seed": 0,
+        "ambient_c": 0,
+        "material_load": 0,
+        "initial_wear_pct": 0,
+        "initial_coolant_pct": 0,
+        "rpm_a": 0,
+        "rpm_b": 0,
+        "rpm_c": 0,
+        "injection_elapsed_s": 0,
+        "target_severity_pct": 0,
+        "sample_interval_s": 0,
+        "duration_s": 0
+      },
+      "duplicate_rows": 0,
+      "sha256": "2f0bb4aee4ebd472147525d53d670795fd1023a2dd25e743b991d880e36be7ad",
+      "duplicate_keys": 0
+    },
+    "classes": {
+      "Normal": 4312,
+      "ExcessiveToolWear": 1390,
+      "MotorOverload": 1364,
+      "LowCoolant": 1340,
+      "SpindleOverheating": 1237,
+      "BearingDegradation": 1187
+    },
+    "sensor_correlation": {
+      "temperature_c": {
+        "temperature_c": 1.0,
+        "vibration_mm_s": 0.0914744873982934,
+        "actual_rpm": 0.07554574185017517,
+        "commanded_rpm": 0.04344464107648001,
+        "motor_current_a": 0.1806896941538563,
+        "tool_wear_pct": -0.019931687554845475,
+        "cutting_force_n": 0.06779376532247734,
+        "coolant_pct": -0.2537104369360595
+      },
+      "vibration_mm_s": {
+        "temperature_c": 0.0914744873982934,
+        "vibration_mm_s": 1.0,
+        "actual_rpm": 0.38671841043318567,
+        "commanded_rpm": 0.0536734518565035,
+        "motor_current_a": 0.4388720263875825,
+        "tool_wear_pct": 0.010957474857187855,
+        "cutting_force_n": 0.4986612945815388,
+        "coolant_pct": 0.1512185210239173
+      },
+      "actual_rpm": {
+        "temperature_c": 0.07554574185017517,
+        "vibration_mm_s": 0.38671841043318567,
+        "actual_rpm": 1.0,
+        "commanded_rpm": 0.5538167428508634,
+        "motor_current_a": 0.4566403529035189,
+        "tool_wear_pct": -0.05194574850463674,
+        "cutting_force_n": 0.3243014039322661,
+        "coolant_pct": 0.1035335593308182
+      },
+      "commanded_rpm": {
+        "temperature_c": 0.04344464107648001,
+        "vibration_mm_s": 0.0536734518565035,
+        "actual_rpm": 0.5538167428508634,
+        "commanded_rpm": 1.0,
+        "motor_current_a": 0.06588820568358536,
+        "tool_wear_pct": -0.038357475649513466,
+        "cutting_force_n": 0.07926132927480761,
+        "coolant_pct": 0.13784059049050013
+      },
+      "motor_current_a": {
+        "temperature_c": 0.1806896941538563,
+        "vibration_mm_s": 0.4388720263875825,
+        "actual_rpm": 0.4566403529035189,
+        "commanded_rpm": 0.06588820568358536,
+        "motor_current_a": 1.0,
+        "tool_wear_pct": -0.09023781368051229,
+        "cutting_force_n": 0.5082059667972875,
+        "coolant_pct": 0.12121246608494912
+      },
+      "tool_wear_pct": {
+        "temperature_c": -0.019931687554845475,
+        "vibration_mm_s": 0.010957474857187855,
+        "actual_rpm": -0.05194574850463674,
+        "commanded_rpm": -0.038357475649513466,
+        "motor_current_a": -0.09023781368051229,
+        "tool_wear_pct": 1.0,
+        "cutting_force_n": 0.15234325809664248,
+        "coolant_pct": 0.056939427563555196
+      },
+      "cutting_force_n": {
+        "temperature_c": 0.06779376532247734,
+        "vibration_mm_s": 0.4986612945815388,
+        "actual_rpm": 0.3243014039322661,
+        "commanded_rpm": 0.07926132927480761,
+        "motor_current_a": 0.5082059667972875,
+        "tool_wear_pct": 0.15234325809664248,
+        "cutting_force_n": 1.0,
+        "coolant_pct": 0.025330326744145655
+      },
+      "coolant_pct": {
+        "temperature_c": -0.2537104369360595,
+        "vibration_mm_s": 0.1512185210239173,
+        "actual_rpm": 0.1035335593308182,
+        "commanded_rpm": 0.13784059049050013,
+        "motor_current_a": 0.12121246608494912,
+        "tool_wear_pct": 0.056939427563555196,
+        "cutting_force_n": 0.025330326744145655,
+        "coolant_pct": 1.0
+      }
+    }
+  },
+  "comparison": {
+    "Logistic Regression": {
+      "validation": {
+        "accuracy": 0.956315289648623,
+        "macro_f1": 0.953781516217668,
+        "weighted_f1": 0.9561632836371623,
+        "macro_precision": 0.9678835435135089,
+        "macro_recall": 0.9413679788497636
+      },
+      "cv_macro_f1": [
+        0.935882619538071,
+        0.8806538714364506,
+        0.8704868891386894
+      ],
+      "training_seconds": 0.3435380000155419,
+      "validation_inference_seconds": 0.002672899980098009
+    },
+    "Random Forest": {
+      "validation": {
+        "accuracy": 0.9320987654320988,
+        "macro_f1": 0.9228741584788221,
+        "weighted_f1": 0.9309956746882608,
+        "macro_precision": 0.9404347743223366,
+        "macro_recall": 0.9092838156096814
+      },
+      "cv_macro_f1": [
+        0.8903519754200303,
+        0.858461648075103,
+        0.8859208115577273
+      ],
+      "training_seconds": 2.6515502999536693,
+      "validation_inference_seconds": 0.09216760005801916
+    },
+    "XGBoost": {
+      "validation": {
+        "accuracy": 0.8024691358024691,
+        "macro_f1": 0.7656332769576881,
+        "weighted_f1": 0.7751189384318021,
+        "macro_precision": 0.848929183641666,
+        "macro_recall": 0.7619381761330278
+      },
+      "cv_macro_f1": [
+        0.8931114424586072,
+        0.8909236162647276,
+        0.6621981373319316
+      ],
+      "training_seconds": 2.727376200025901,
+      "validation_inference_seconds": 0.021316200029104948
+    }
+  },
+  "windows": {
+    "train": 6318,
+    "validation": 2106,
+    "test": 2106
+  },
+  "test_inference_seconds": 0.002781999995931983,
+  "single_sample_mean_ms": 0.6714199995622039,
+  "selected": "Logistic Regression",
+  "test": {
+    "accuracy": 0.9601139601139601,
+    "macro_f1": 0.9549209030655161,
+    "weighted_f1": 0.9599930471806827,
+    "macro_precision": 0.9654195011337868,
+    "macro_recall": 0.9474173272923084
+  },
+  "test_log_loss": 0.16060033440589905,
+  "test_multiclass_brier": 0.06206342097049389,
+  "per_class": {
+    "BearingDegradation": {
+      "precision": 1.0,
+      "recall": 0.8644688644688645,
+      "f1-score": 0.9273084479371316,
+      "support": 273.0
+    },
+    "ExcessiveToolWear": {
+      "precision": 1.0,
+      "recall": 0.9667774086378738,
+      "f1-score": 0.9831081081081081,
+      "support": 301.0
+    },
+    "LowCoolant": {
+      "precision": 1.0,
+      "recall": 0.973384030418251,
+      "f1-score": 0.9865125240847784,
+      "support": 263.0
+    },
+    "MotorOverload": {
+      "precision": 0.8739495798319328,
+      "recall": 0.9585253456221198,
+      "f1-score": 0.9142857142857143,
+      "support": 217.0
+    },
+    "Normal": {
+      "precision": 0.9423769507803121,
+      "recall": 1.0,
+      "f1-score": 0.9703337453646477,
+      "support": 785.0
+    },
+    "SpindleOverheating": {
+      "precision": 0.9761904761904762,
+      "recall": 0.9213483146067416,
+      "f1-score": 0.9479768786127167,
+      "support": 267.0
+    },
+    "accuracy": 0.9601139601139601,
+    "macro avg": {
+      "precision": 0.9654195011337868,
+      "recall": 0.9474173272923084,
+      "f1-score": 0.9549209030655161,
+      "support": 2106.0
+    },
+    "weighted avg": {
+      "precision": 0.9625146354838231,
+      "recall": 0.9601139601139601,
+      "f1-score": 0.9599930471806827,
+      "support": 2106.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      236,
+      0,
+      0,
+      19,
+      18,
+      0
+    ],
+    [
+      0,
+      291,
+      0,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      256,
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      208,
+      3,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      785,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      11,
+      10,
+      246
+    ]
+  ],
+  "anomaly": {
+    "accuracy": 0.4567901234567901,
+    "macro_f1": 0.4185628274298225,
+    "weighted_f1": 0.38061869655861014,
+    "macro_precision": 0.6323854850914036,
+    "macro_recall": 0.5582076886358047
+  },
+  "early": {
+    "threshold": 0.7500000000000001,
+    "test_rows": 1117,
+    "positive_rows": 283,
+    "precision": 0.8672566371681416,
+    "recall": 0.3462897526501767,
+    "false_alarm_sample_rate": 0.017985611510791366,
+    "detected_events": 4,
+    "missed_events": 1,
+    "lead_seconds": [
+      29.0,
+      8.0,
+      5.5,
+      30.0
+    ],
+    "brier": 0.10856934636831284,
+    "constant_training_prevalence_brier": 0.18925473863406794,
+    "calibration": [
+      {
+        "count": 758,
+        "observed": 0.09102902374670185,
+        "mean_probability": 0.08431608974933624
+      },
+      {
+        "count": 119,
+        "observed": 0.16806722689075632,
+        "mean_probability": 0.2635311186313629
+      },
+      {
+        "count": 63,
+        "observed": 0.7301587301587301,
+        "mean_probability": 0.4994295835494995
+      },
+      {
+        "count": 77,
+        "observed": 0.7402597402597403,
+        "mean_probability": 0.6766478419303894
+      },
+      {
+        "count": 100,
+        "observed": 0.91,
+        "mean_probability": 0.9476280808448792
+      }
+    ],
+    "sessions_with_event": {
+      "train": 15,
+      "validation": 4,
+      "test": 5
+    }
+  },
+  "auxiliary_timings": {
+    "anomaly_training_s": 0.4927760000573471,
+    "anomaly_test_s": 0.04844529996626079,
+    "early_training_s": 0.1805331000359729,
+    "early_test_s": 0.0022890999680384994
+  },
+  "onnx": {
+    "classifier": {
+      "samples": 2106,
+      "max_abs_error": 4.172325134277344e-07,
+      "labels_match": true
+    },
+    "early_warning": {
+      "samples": 1117,
+      "max_abs_error": 2.384185791015625e-07,
+      "labels_match": true
+    },
+    "anomaly": {
+      "samples": 2106,
+      "max_abs_error": 1.5709184109091723e-07,
+      "labels_match": true
+    }
+  }
+}
